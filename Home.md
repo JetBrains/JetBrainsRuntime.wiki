@@ -10,5 +10,5 @@ JetBrains Runtime is not a certified build of OpenJDK. Please, use at your own r
 |:---|:---|:---|
 |[Bug Tacker](http://youtrack.jetbrains.com/issues/JBR)|[Fonts Layout/Rendering](https://confluence.jetbrains.com/display/JBR/Fonts+Layout+Rendering)||
 |[Review Board](https://upsource.jetbrains.com/jetbrains-runtime)|[Java2D Rendering Logging](https://github.com/JetBrains/JetBrainsRuntime/wiki/Java2D-Rendering-Logging)||
-|[JBR11 Workspace](https://github.com/JetBrains/JetBrainsRuntime/tree/master)||[JBR11 Releases](https://github.com/JetBrains/JetBrainsRuntime/tree/master#releases)|
-|[JBR17 Workspace](https://github.com/JetBrains/JetBrainsRuntime/tree/master17)||[JBR17 Releases](https://github.com/JetBrains/JetBrainsRuntime/tree/master17#releases)|
+|[JBR11 Workspace](https://github.com/JetBrains/JetBrainsRuntime/tree/master)||[JBR11 Releases](https://github.com/JetBrains/JetBrainsRuntime/tree/jbr11#releases)|
+|[JBR17 Workspace](https://github.com/JetBrains/JetBrainsRuntime/tree/master17)||[JBR17 Releases](https://github.com/JetBrains/JetBrainsRuntime/tree/jbr17#releases)|
